@@ -78,6 +78,48 @@ class CheckerExitCodeTests(unittest.TestCase):
         self.assertNotIn("project-os.yaml", result.stdout)
 
 
+class L2LockFileCLITests(unittest.TestCase):
+    """独立临时输入只用于 CLI 单测，不是实际 L2 接入或消费证据。"""
+
+    def run_l2_cli(self, lock_name=None, directory=False):
+        with tempfile.TemporaryDirectory(prefix="unit-test-l2-lock-") as temp_dir:
+            repo = Path(temp_dir)
+            if lock_name is not None:
+                lock_path = repo / lock_name
+                if directory:
+                    lock_path.mkdir()
+                else:
+                    # 只验证认可文件名和文件类型，不证明此最小内容是有效锁。
+                    lock_path.write_text("schema_version: 1\n", encoding="utf-8")
+            return subprocess.run(
+                [sys.executable, str(MODULE_PATH), str(repo), "--l2-mode", "--report"],
+                check=False,
+                capture_output=True,
+                text=True,
+            )
+
+    def assert_lock_rejected(self, result):
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        self.assertIn("[P0] L2-LOCK", result.stdout)
+        self.assertIn('"pass": false', result.stdout)
+
+    def test_l2_cli_rejects_missing_lock_file(self):
+        self.assert_lock_rejected(self.run_l2_cli())
+
+    def test_l2_cli_rejects_lock_named_directories(self):
+        for lock_name in ("project-os.lock", "project-os.lock.yaml", "project-os.lock.yml"):
+            with self.subTest(lock_name=lock_name):
+                self.assert_lock_rejected(self.run_l2_cli(lock_name, directory=True))
+
+    def test_l2_cli_accepts_each_recognized_regular_file_name(self):
+        for lock_name in ("project-os.lock", "project-os.lock.yaml", "project-os.lock.yml"):
+            with self.subTest(lock_name=lock_name):
+                result = self.run_l2_cli(lock_name)
+                self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+                self.assertNotIn("L2-LOCK", result.stdout)
+                self.assertIn('"pass": true', result.stdout)
+
+
 class CheckerGovernanceTests(unittest.TestCase):
     def make_repo(self, files):
         temp_dir = tempfile.TemporaryDirectory()

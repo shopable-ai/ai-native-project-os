@@ -23,7 +23,7 @@
   python3 linters/check_controlled_objects.py <repo_root> [--report] [--l2-mode]
 
   --report    打印详细报告（默认只打印摘要）
-  --l2-mode   L2 项目接入模式（额外检查 project-os.lock 是否存在）
+  --l2-mode   L2 项目接入模式（额外检查 project-os.lock 是否指向普通文件）
 """
 from __future__ import annotations
 
@@ -2492,17 +2492,17 @@ def check_c14_review_policy_certification(repo: Path, files: list[Path]) -> list
 
 
 def check_l2_mode(repo: Path) -> list[Finding]:
-    """L2 模式：额外检查 project-os.lock 是否存在。"""
+    """L2 模式：额外检查 project-os.lock 是否指向普通文件。"""
     findings: list[Finding] = []
     lock_candidates = [
         repo / "project-os.lock",
         repo / "project-os.lock.yaml",
         repo / "project-os.lock.yml",
     ]
-    if not any(p.exists() for p in lock_candidates):
+    if not any(p.is_file() for p in lock_candidates):
         findings.append(Finding(
             "L2-LOCK", "P0", ".",  0,
-            "L2 项目缺少 project-os.lock（或 .yaml/.yml），无法验证 L1 版本锁定",
+            "L2 项目缺少 project-os.lock 普通文件（或 .yaml/.yml）；同名目录不能作为锁文件",
         ))
     return findings
 

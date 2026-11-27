@@ -100,6 +100,8 @@ python3 {{l1_repo}}/linters/check_controlled_objects.py \
 
 接入门禁至少要求：命令 `EXIT=0`、无 P0/P1 finding、锁文件存在、关键 traceability 指向批准对象。`EXIT=0` 只是必要条件，不替代 L2 自己的语义验收。
 
+检查器的 `L2-LOCK` 项仅确认 `project-os.lock`、`project-os.lock.yaml` 或 `project-os.lock.yml` 之一指向普通文件；同名目录不满足条件。该项不解析锁内容，也不校验版本、兼容范围、协议 hash 或真实消费。锁定内容仍须按第 3 节填写与核对，并满足后续接入和阶段门禁。
+
 ## 7. Evidence 所有权
 
 检查器输出的 JSON Evidence 保存在：
