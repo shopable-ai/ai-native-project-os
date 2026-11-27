@@ -8,7 +8,20 @@ version: 2
 compatibility:
   historical_read_contract_versions: [1, 2]
   stage_exit_contract_versions: [2]
-  migration: v1_gate_records_remain_historical_but_cannot_satisfy_new_S2_to_S6_exit_criteria
+  migration: |-
+    v1_gate_records_remain_historical_but_cannot_satisfy_new_S2_to_S6_exit_criteria
+    人工迁移器：manual-s5-adr-applicability，version=1；这是人工程序，不是已实现的自动迁移器。
+    来源：stage-exit-gates-contract@2#stages.S5，sha256:3a2f4b5e8c43cafa7eb028df41d6c5207c8b182d6533a486817bd25ef57507ee。
+    目标：stage-exit-gates-contract@2#stages.S5，sha256:692f3cfc552530a66b12e76ff53c727380e740b345012b7b00f55aa0243bbf9c。
+    指纹算法：对解析后的 stages.S5 执行 UTF-8 JSON 序列化（ensure_ascii=False、sort_keys=True、separators=(",", ":")），再计算 SHA256。
+    契约 version 仍为 2，schema_version 仍为 1，字段结构不变；同为 @2 不表示 S5 义务或旧 Evidence 自动兼容。
+    1. 固定迁移前 L1 revision、L2 原锁定和目标内容指纹；若来源或目标 S5 hash 不匹配，停止本程序。盘点受影响 S5 记录、Spec/Task 及下游 Evidence/Verdict/Claim；将相关 L2 锁定置为待复核，依既有失效传播规则处理相关依赖。
+    2. 重新判断是否存在架构选择、既有决策变化或替代关系：有则须适用且已接受的 ADR，无则须可审计的 N/A 理由并继续遵守适用既有决策；缺失决策或 Evidence 不能改记 N/A。始终复核批准需求的 version/content_hash、当前 baseline、Decision Gate 和 Evidence 的适用性/新鲜度。
+    3. 执行下列 L1 静态验证，并按实际 L2 门禁的 verification_commands 验证受影响范围。依原授权与职责分离重新审核、签发绑定目标 S5 hash 的新门禁记录；旧记录和旧 hash 保留为历史，不原地改写。锁定与下游完成声明只有在各自复核通过后才能更新。
+    L1 验证命令：python3 -m unittest tests.test_requirement_design_layer tests.test_operational_spine_docs tests.test_contract_policy_boundaries -v
+    L1 定向检查：python3 -c 'from pathlib import Path; import linters.check_controlled_objects as c; r=Path(".").resolve(); f=c.iter_repo_files(r,skip_run_artifacts=True); x=c.check_c8_stage_gate_contract(r,f)+c.check_c11_authority_and_contract_references(r,f); print([v.as_dict() for v in x]); raise SystemExit(c.exit_code_for_findings(x))'
+    4. 迁移失败保留或恢复迁移前固定的 L1 revision、L2 原锁定与旧证据；新建记录按既有规则失效并保留审计。不得部分升级后继续签发完成声明；重试前重新核对所有版本与依赖。
+    Fixture 与剩余不兼容：fixtures/requirement-design/positive 和 negative 仅证明含 ADR 的静态样例；阶段一致性测试与 C8/C11 只证明声明、结构和引用。旧 S5 hash 记录不能满足目标定义；本程序未证明无 ADR 分支的运行时裁决、真实 L2 迁移或自动失效传播。
 
 # 这些坐标独立记录；任何一个坐标都不能被另一个坐标的值推导或替代。
 independent_axes:
@@ -388,7 +401,9 @@ stages:
   S5:
     required_inputs:
       - engineering_design_acceptance_criteria_approved_spec_baseline_dependencies_and_authorization_constraints
-      - approved_functional_requirement_version_and_hash_current_requirement_baseline_and_accepted_ADR
+      # 需求与基线始终必需；ADR 沿用 S3/S4 的适用条件。
+      - approved_functional_requirement_version_and_hash_current_requirement_baseline
+      - accepted_ADRs_when_architecture_choice_exists
       - acceptance_coverage_stable_behavior_case_ids_and_resolvable_criterion_refs
     required_artifacts:
       - spec_package_derived_task_tree_BDD_ATDD_TDD_workflow_and_local_skills_or_tools
@@ -402,7 +417,9 @@ stages:
       - behavior_case_coverage_and_criterion_references_are_resolvable_and_fail_closed
     evidence_requirements:
       - static_checks_contract_tests_task_coverage_dependency_authorization_checks_and_recovery_plan
-      - spec_functional_requirement_baseline_and_ADR_binding_evidence
+      - spec_functional_requirement_and_baseline_binding_evidence
+      # 无架构选择须有可审计 N/A 审核；缺失 Evidence 仍按门禁不变量返回 unknown。
+      - accepted_ADR_binding_evidence_or_auditable_not_applicable_review
     invalidation_triggers:
       - spec_criteria_dependency_implementation_counterevidence_permission_or_plan_changes
       - functional_requirement_intent_hash_approval_route_certification_or_requirement_baseline_changes

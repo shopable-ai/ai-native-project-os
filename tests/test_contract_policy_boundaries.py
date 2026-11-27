@@ -233,6 +233,35 @@ class ContractPolicyBoundaryTests(unittest.TestCase):
             "architecture_decision_or_auditable_not_applicable_reason",
             contract["stages"]["S3"]["required_artifacts"],
         )
+        # S5 必须保留 S3 的 N/A 路径，并沿用 S4 的条件式 ADR 输入。
+        for stage_name in ("S4", "S5"):
+            adr_inputs = {
+                item
+                for item in contract["stages"][stage_name]["required_inputs"]
+                if "ADR" in item
+            }
+            self.assertEqual(
+                adr_inputs,
+                {"accepted_ADRs_when_architecture_choice_exists"},
+                stage_name,
+            )
+        s5 = contract["stages"]["S5"]
+        self.assertIn(
+            "approved_functional_requirement_version_and_hash_current_requirement_baseline",
+            s5["required_inputs"],
+        )
+        self.assertIn(
+            "spec_functional_requirement_and_baseline_binding_evidence",
+            s5["evidence_requirements"],
+        )
+        self.assertEqual(
+            {item for item in s5["evidence_requirements"] if "ADR" in item},
+            {"accepted_ADR_binding_evidence_or_auditable_not_applicable_review"},
+        )
+        self.assertIn(
+            "missing_unverified_stale_or_scope_mismatched_evidence_yields_unknown",
+            record["invariants"],
+        )
         self.assertIn(
             "test_space_model_and_acceptance_coverage_matrix",
             contract["stages"]["S4"]["required_artifacts"],

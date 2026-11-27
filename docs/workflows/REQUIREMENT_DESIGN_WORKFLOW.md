@@ -101,7 +101,9 @@ baseline_id + version + requirement stable_id/version/content_hash 集合
 
 ## 7. 从批准需求进入 ADR 与 Spec
 
-候选实现要点先进入研究、方案比较和 ADR。只有已接受 ADR 和通过 Decision Gate 的实现约束才能进入工程设计。
+候选实现要点按需进入研究。存在架构选择、既有决策变化或需要替代关系时，依[项目交付工作流](PROJECT_DELIVERY_WORKFLOW.md)先进行方案比较并形成/更新 ADR；适用 ADR 必须已接受，才能进入工程设计。没有这类决策事项时，依[阶段退出门禁](STAGE_EXIT_GATES.md)在 S3 记录可审计的 `not_applicable` 理由，不生成空 ADR，继续遵守仍适用的既有决策。
+
+进入工程设计的实现约束必须通过 Decision Gate。`not_applicable` 只说明本次无需架构选择，不能替代需求批准、当前基线绑定或阻断性 Unknown 的处置；尚未解决的决策或缺失证据不能视为不适用。
 
 Spec 必须精确引用功能需求 `stable_id/version/content_hash`、当前 Requirement Baseline、适用 ADR/工程设计以及事前验收判据与失败状态。
 
