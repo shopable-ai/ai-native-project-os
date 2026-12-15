@@ -201,3 +201,20 @@ items:
     evaluation_status: not_evaluated
     required_evidence: [upgrade_rollback_test, sbom_generation, clean_environment_restore]
     next_action: "第一个采用 `standard` 基础治理配置且要求 production 叠加能力的项目完成本地证明后开展"
+
+  - id: AI-NATIVE-ENGINEERING-OS-RECONCILIATION-R1
+    title: AI 原生研发核心问题与跨会话交接验证
+    priority: P1
+    adapter_candidate: false
+    blocks_decision: DECIDE-TASK-HANDOFF-VIEW
+    blocking_active: false
+    owner: unassigned
+    decision_question: 缩进任务树能否在不拖慢业务交付的情况下减少目标漂移、重复执行和错误完成声明
+    research_package: research/ai-native-engineering-os-reconciliation-r1/
+    evidence_refs: []
+    verdict_ref: null
+    fallback_available: true
+    candidates: [summary-only, adaptive-task-tree]
+    evaluation_status: not_evaluated
+    required_evidence: [baseline_comparison, handoff_replay, adversarial_review]
+    next_action: 对照现有规范并回放缺证据、版本变化和详情不可用三个样例
