@@ -234,4 +234,4 @@ items:
     candidates: [ad-hoc-search, project-instructions, installed-skill]
     evaluation_status: not_evaluated
     required_evidence: [trigger_replay, identity_check, regression_replay]
-    next_action: 从 brief.md 进入，按 experiment-plan.md 比较网页和 Codex 的正反例
+    next_action: 模拟分流见研究包 evidence/recheck.txt，下一步用同一真实任务在网页与 Codex 回放并比较误选与漏验

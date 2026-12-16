@@ -5,4 +5,4 @@
 - `archive/{research_id}_{slug}/`：决策完成后保存原始研究和证据。
 - 已批准结论必须升格到对应权威目录；研究区不保留第二份正式结论。
 
-本设计基线不预建空研究包。开始 RSH-OSS-001 后，才从 `templates/research-package/` 实例化首个活动研究目录。
+当前可从 [方法复用试点](active/RSH-METHOD-001_method-reuse/brief.md) 进入。任务状态以登记表为准。
