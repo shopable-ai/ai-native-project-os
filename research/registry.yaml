@@ -218,3 +218,20 @@ items:
     evaluation_status: not_evaluated
     required_evidence: [baseline_comparison, handoff_replay, adversarial_review]
     next_action: 对照现有规范并回放缺证据、版本变化和详情不可用三个样例
+
+  - id: RSH-METHOD-001
+    title: 经验收录与跨端技能调用试验
+    priority: P1
+    adapter_candidate: false
+    blocks_decision: DECIDE-METHOD-REUSE-ENTRY
+    blocking_active: false
+    owner: unassigned
+    decision_question: 项目短入口能否降低误选和重复交代并保持回归证据有效
+    research_package: research/active/RSH-METHOD-001_method-reuse/
+    evidence_refs: []
+    verdict_ref: null
+    fallback_available: true
+    candidates: [ad-hoc-search, project-instructions, installed-skill]
+    evaluation_status: not_evaluated
+    required_evidence: [trigger_replay, identity_check, regression_replay]
+    next_action: 从 brief.md 进入，按 experiment-plan.md 比较网页和 Codex 的正反例
