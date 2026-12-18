@@ -1,0 +1,51 @@
+schema_version: 1
+research_id: RSH-AGENTIC-001
+status: candidate_sources_pending_node_audit
+# 来源是候选研究材料，不是已批准事实；R1 未完成逐节点审计。
+sources:
+  - id: SRC-LEAF
+    title: Loop Engineering for Agentic Software Systems
+    url: https://doi.org/10.1111/exsy.70442
+    date: '2026-10-07'
+    authority: published_journal_review
+    scope: 三平面及循环模式分类；正式期刊摘要与作者公开预印本
+  - id: SRC-PAPALINI
+    title: Loop Engineering for AI Agents
+    url: https://www.oreilly.com/library/view/loop-engineering-for/9781808766411/
+    date: '2026'
+    authority: published_book
+    scope: 公开简介和目录；非完整正文
+  - id: SRC-ANTHROPIC-HARNESS
+    url: https://www.anthropic.com/research/effective-harnesses-for-long-running-agents
+    date: '2025-11-26'
+    authority: official_engineering_report
+    scope: 增量执行、交接与端到端测试
+  - id: SRC-OPENAI-HARNESS
+    url: https://openai.com/index/harness-engineering/
+    date: '2026-02-11'
+    authority: official_engineering_report
+    scope: 工程环境、反馈与仓库知识
+  - id: SRC-REACT
+    url: https://arxiv.org/pdf/2210.03629
+    date: '2022'
+    authority: original_research
+    scope: 推理、行动及观察
+  - id: SRC-SELF-REFINE
+    url: https://arxiv.org/pdf/2303.17651
+    date: '2023'
+    authority: original_research
+    scope: 迭代反馈与改进
+  - id: SRC-REFLEXION
+    url: https://arxiv.org/pdf/2303.11366
+    date: '2023'
+    authority: original_research
+    scope: 语言反馈与经验
+  - id: SRC-GRAPH
+    url: https://www.oreilly.com/library/view/graph-engineering/9781808812477/
+    date: '2026'
+    authority: published_book
+    scope: 公开简介和目录；非完整正文
+  - id: SRC-OTHER
+    authority: mixed
+    scope: R1 第9节其他来源；R2 逐项补齐权威等级、日期和节点关联
+    ref: knowledge-universe-r1.zh-CN.md

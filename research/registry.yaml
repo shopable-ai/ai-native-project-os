@@ -235,3 +235,20 @@ items:
     evaluation_status: not_evaluated
     required_evidence: [trigger_replay, identity_check, regression_replay]
     next_action: 模拟分流见研究包 evidence/recheck.txt，下一步用同一真实任务在网页与 Codex 回放并比较误选与漏验
+
+  - id: RSH-AGENTIC-001
+    title: Agentic Engineering 知识宇宙与 Loop Engineering 方法体系
+    priority: P1
+    adapter_candidate: false
+    blocks_decision: DECIDE-AGENTIC-KNOWLEDGE-ORGANIZATION
+    blocking_active: false
+    owner: unassigned
+    decision_question: 如何建立可检索可扩展的知识分类与方法卡体系而不阻碍现有工程实践
+    research_package: research/active/RSH-AGENTIC-001_agentic-engineering-knowledge/
+    evidence_refs: []
+    verdict_ref: null
+    fallback_available: true
+    candidates: [single-tree, primary-tree-with-relations-and-pattern-index, task-first-discovery]
+    evaluation_status: not_evaluated
+    required_evidence: [source_node_mapping, historical_method_deduplication, retrieval_comparison, loop_fixture_and_real_task_replay, independent_adversarial_review]
+    next_action: 继承 R1 并按 next-prompt-r2.md 开展 R2 候选研究与非阻断最小验证
