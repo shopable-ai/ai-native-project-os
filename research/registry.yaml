@@ -253,4 +253,4 @@ items:
     candidates: [single-tree, primary-tree-with-relations-and-pattern-index, task-first-discovery]
     evaluation_status: not_evaluated
     required_evidence: [source_node_mapping, historical_method_deduplication, retrieval_comparison, loop_fixture_and_real_task_replay, independent_adversarial_review]
-    next_action: R2 候选增量已形成；按 next-prompt-local-r2.md 执行真实低风险切片、独立复审和历史去重
+    next_action: R2 候选增量已形成；按 next-prompt-local-r2.md 执行真实低风险切片、独立复审和历史去重；长期阅读与工程方法入口见 knowledge-universe/README.md 和 method-universe/README.md（ADR-0006）

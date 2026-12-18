@@ -29,6 +29,9 @@ AI 项目推进操作系统用于把模糊需求转化为可研究、可决策�
 
 [收录新经验、沿用指定技能、保护已通过项](research/active/RSH-METHOD-001_method-reuse/brief.md) · 非阻断试点。可从一个任务开始，完整分类和全局评分不影响独立试用。
 
+- [工程方法宇宙](method-universe/README.md) · 直接选择候选方法卡，按现有门禁试用。
+- [知识宇宙导航](knowledge-universe/README.md) · 独立跨域知识库与原研究回退入口。
+
 ## 第一次阅读
 
 1. [人类总览与四条主线](docs/architecture/AI_PROJECT_OS_OVERVIEW.md)

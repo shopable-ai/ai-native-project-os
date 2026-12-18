@@ -18,3 +18,6 @@
 - [R2 知识体系与七树](knowledge-universe-r2.zh-CN.md) · [节点迁移](node-map-r2.json) · [来源](source-audit-r2.md) · [历史对账](historical-mapping-r2.md)
 - [方法与模式](methods-r2.md) · [对照](options-r2.md) · [实验及证据](experiment-plan-r2.md) · [评审](adversarial-review-r2.md) · [R2 Verdict](verdict-r2.md)
 - [本地 Codex 真实实践接续](next-prompt-local-r2.md)。本轮仍为候选、非阻断、not_evaluated；R1 原始文件保留。
+
+## 长期阅读 / 方法存放裁决（2026-12-18）
+用户批准分离 Research、知识宇宙与方法宇宙，见 [ADR-0006](../../../decisions/ADR-0006-separate-knowledge-method-research.md)。原 R1/R2 内容和证据保留历史快照 `3e15b146a9e9316c9457eabe67f5e4c31f1edf45`；后续候选编辑从 [知识导航](../../../knowledge-universe/README.md) 、[工程方法](../../../method-universe/agentic-engineering/loop-engineering/README.md) 进入。研究门禁、真实试验和 not_evaluated 状态不变。
