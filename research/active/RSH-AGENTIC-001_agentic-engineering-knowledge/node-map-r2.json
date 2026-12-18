@@ -1,0 +1,1333 @@
+{
+  "version": "R2-candidate",
+  "scope": "R1 ID mapping, not approved taxonomy",
+  "sources": [
+    "LEAF",
+    "PAP",
+    "AH",
+    "OH",
+    "OS",
+    "EV",
+    "RE",
+    "SR",
+    "RF",
+    "GRAPH",
+    "RALPH",
+    "SYM",
+    "BE",
+    "CTX",
+    "OSCORE",
+    "GATE",
+    "METHOD"
+  ],
+  "domains": [
+    {
+      "old_id": "AE-01",
+      "label": "Prompt Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "CTX",
+      "evidence_scope": "上下文 anatomy 摘要片段",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-02",
+      "label": "Specification Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "GATE",
+      "evidence_scope": "全文",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-03",
+      "label": "Context Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "CTX",
+      "evidence_scope": "上下文 anatomy 摘要片段",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-04",
+      "label": "Memory Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "AH",
+      "evidence_scope": "公开报告开头/摘要片段",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-05",
+      "label": "Graph Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "GRAPH",
+      "evidence_scope": "目录，第1–3章",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-06",
+      "label": "Agent Architecture",
+      "disposition": "retain_boundary_refined",
+      "source": "RE",
+      "evidence_scope": "摘要/版本及 PDF 检索片段",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-07",
+      "label": "Harness Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "OH",
+      "evidence_scope": "公开文章标题/目录片段",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-08",
+      "label": "Loop Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "LEAF",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-09",
+      "label": "Orchestration Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "BE",
+      "evidence_scope": "官方模式摘要/对应段落检索片段",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-10",
+      "label": "Tool & Skill Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "OSCORE",
+      "evidence_scope": "全文",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-11",
+      "label": "Evaluation Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "EV",
+      "evidence_scope": "公开文章开头及搜索摘要",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-12",
+      "label": "Reliability Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "OSCORE",
+      "evidence_scope": "全文",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-13",
+      "label": "Governance Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "OSCORE",
+      "evidence_scope": "全文",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-14",
+      "label": "Observability & Cost Engineering",
+      "disposition": "retain_boundary_refined",
+      "source": "LEAF",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "candidate_domain_synthesis"
+    },
+    {
+      "old_id": "AE-15",
+      "label": "AgentOps & Evolution",
+      "disposition": "retain_boundary_refined",
+      "source": "OH",
+      "evidence_scope": "公开文章标题/目录片段",
+      "claim_basis": "candidate_domain_synthesis"
+    }
+  ],
+  "facets": [
+    {
+      "old_id": "LE-A",
+      "label": "循环基础理论",
+      "disposition": "retain_as_view",
+      "source": "LEAF",
+      "claim_basis": "candidate_facet_inference"
+    },
+    {
+      "old_id": "LE-B",
+      "label": "目标与完成契约",
+      "disposition": "retain_as_view",
+      "source": "LEAF",
+      "claim_basis": "candidate_facet_inference"
+    },
+    {
+      "old_id": "LE-C",
+      "label": "循环触发与调度",
+      "disposition": "retain_as_view",
+      "source": "LEAF",
+      "claim_basis": "candidate_facet_inference"
+    },
+    {
+      "old_id": "LE-D",
+      "label": "规划与动态决策",
+      "disposition": "retain_as_view",
+      "source": "LEAF",
+      "claim_basis": "candidate_facet_inference"
+    },
+    {
+      "old_id": "LE-E",
+      "label": "循环执行机制",
+      "disposition": "retain_as_view",
+      "source": "LEAF",
+      "claim_basis": "candidate_facet_inference"
+    },
+    {
+      "old_id": "LE-F",
+      "label": "反馈与迭代修正",
+      "disposition": "retain_as_view",
+      "source": "LEAF",
+      "claim_basis": "candidate_facet_inference"
+    },
+    {
+      "old_id": "LE-G",
+      "label": "验证与终止机制",
+      "disposition": "retain_as_view",
+      "source": "LEAF",
+      "claim_basis": "candidate_facet_inference"
+    },
+    {
+      "old_id": "LE-H",
+      "label": "状态持久化与成果继承",
+      "disposition": "retain_as_view",
+      "source": "LEAF",
+      "claim_basis": "candidate_facet_inference"
+    },
+    {
+      "old_id": "LE-I",
+      "label": "失败处理与可靠性",
+      "disposition": "retain_as_view",
+      "source": "LEAF",
+      "claim_basis": "candidate_facet_inference"
+    },
+    {
+      "old_id": "LE-J",
+      "label": "多智能体与多循环协作",
+      "disposition": "retain_as_view",
+      "source": "LEAF",
+      "claim_basis": "candidate_facet_inference"
+    },
+    {
+      "old_id": "LE-K",
+      "label": "循环治理与资源管理",
+      "disposition": "retain_as_view",
+      "source": "LEAF",
+      "claim_basis": "candidate_facet_inference"
+    },
+    {
+      "old_id": "LE-L",
+      "label": "循环学习与持续演进",
+      "disposition": "retain_as_view",
+      "source": "LEAF",
+      "claim_basis": "candidate_facet_inference"
+    }
+  ],
+  "nodes": [
+    {
+      "old_id": "LE-A.01",
+      "facet": "LE-A",
+      "label": "反馈与闭环控制",
+      "canonical_owner": "AE-08",
+      "kind": "concept",
+      "disposition": "retain",
+      "canonical_ref": "LE-A.01",
+      "source": "LEAF",
+      "source_version": "2026-10-07; Expert Systems 43(11), e70442",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-A.02",
+      "facet": "LE-A",
+      "label": "状态机与状态转换",
+      "canonical_owner": "AE-08",
+      "kind": "concept",
+      "disposition": "retain",
+      "canonical_ref": "LE-A.02",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-A.03",
+      "facet": "LE-A",
+      "label": "收敛与发散",
+      "canonical_owner": "AE-08",
+      "kind": "concept",
+      "disposition": "retain",
+      "canonical_ref": "LE-A.03",
+      "source": "LEAF",
+      "source_version": "2026-10-07; Expert Systems 43(11), e70442",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-A.04",
+      "facet": "LE-A",
+      "label": "确定性控制与概率性推理",
+      "canonical_owner": "AE-06",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-A.04",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-A.05",
+      "facet": "LE-A",
+      "label": "最小充分循环",
+      "canonical_owner": "AE-08",
+      "kind": "concept",
+      "disposition": "retain",
+      "canonical_ref": "LE-A.05",
+      "source": "PAP",
+      "source_version": "2026-10; ISBN 9781808766411",
+      "evidence_scope": "目录/公开前言",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-B.01",
+      "facet": "LE-B",
+      "label": "Goal 定义",
+      "canonical_owner": "AE-02",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-B.01",
+      "source": "LEAF",
+      "source_version": "2026-10-07; Expert Systems 43(11), e70442",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-B.02",
+      "facet": "LE-B",
+      "label": "可度量完成条件",
+      "canonical_owner": "AE-02",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-B.02",
+      "source": "GATE",
+      "source_version": "blob ba1e48e0aa17329169c578889c2518c54e9bcd99",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-B.03",
+      "facet": "LE-B",
+      "label": "不变约束",
+      "canonical_owner": "AE-02",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-B.03",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-B.04",
+      "facet": "LE-B",
+      "label": "目标分解",
+      "canonical_owner": "AE-02",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-B.04",
+      "source": "BE",
+      "source_version": "2024; 访问2026-12-18",
+      "evidence_scope": "官方模式摘要/对应段落检索片段",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-B.05",
+      "facet": "LE-B",
+      "label": "停止与退出契约",
+      "canonical_owner": "AE-08",
+      "kind": "concept",
+      "disposition": "retain",
+      "canonical_ref": "LE-B.05",
+      "source": "OS",
+      "source_version": "2026-11-02",
+      "evidence_scope": "公开文章摘要片段",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-C.01",
+      "facet": "LE-C",
+      "label": "时间触发",
+      "canonical_owner": "AE-09",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-C.01",
+      "source": "PAP",
+      "source_version": "2026-10; ISBN 9781808766411",
+      "evidence_scope": "目录/公开前言",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-C.02",
+      "facet": "LE-C",
+      "label": "事件触发",
+      "canonical_owner": "AE-09",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-C.02",
+      "source": "LEAF",
+      "source_version": "2026-10-07; Expert Systems 43(11), e70442",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-C.03",
+      "facet": "LE-C",
+      "label": "队列触发",
+      "canonical_owner": "AE-09",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-C.03",
+      "source": "SYM",
+      "source_version": "main; 未锁 Git SHA，2026-12-18",
+      "evidence_scope": "§1 lines 179–181",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-C.04",
+      "facet": "LE-C",
+      "label": "优先级调度",
+      "canonical_owner": "AE-09",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-C.04",
+      "source": "PAP",
+      "source_version": "2026-10; ISBN 9781808766411",
+      "evidence_scope": "目录/公开前言",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-C.05",
+      "facet": "LE-C",
+      "label": "依赖就绪触发",
+      "canonical_owner": "AE-09",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-C.05",
+      "source": "SYM",
+      "source_version": "main; 未锁 Git SHA，2026-12-18",
+      "evidence_scope": "§1 lines 179–181",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-D.01",
+      "facet": "LE-D",
+      "label": "Plan-Execute",
+      "canonical_owner": "AE-06",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-D.01",
+      "source": "LEAF",
+      "source_version": "2026-10-07; Expert Systems 43(11), e70442",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis",
+      "related_pattern": "LP-02"
+    },
+    {
+      "old_id": "LE-D.02",
+      "facet": "LE-D",
+      "label": "动态重新规划",
+      "canonical_owner": "AE-06",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-D.02",
+      "source": "LEAF",
+      "source_version": "2026-10-07; Expert Systems 43(11), e70442",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-D.03",
+      "facet": "LE-D",
+      "label": "任务优先级决策",
+      "canonical_owner": "AE-09",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-D.03",
+      "source": "BE",
+      "source_version": "2024; 访问2026-12-18",
+      "evidence_scope": "官方模式摘要/对应段落检索片段",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-D.04",
+      "facet": "LE-D",
+      "label": "多方案决策",
+      "canonical_owner": "AE-06",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-D.04",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-D.05",
+      "facet": "LE-D",
+      "label": "阻塞识别与任务切换",
+      "canonical_owner": "AE-08",
+      "kind": "technique",
+      "disposition": "retain",
+      "canonical_ref": "LE-D.05",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-E.01",
+      "facet": "LE-E",
+      "label": "ReAct",
+      "canonical_owner": "AE-06",
+      "kind": "pattern",
+      "disposition": "redirect_to_pattern",
+      "canonical_ref": "LP-01",
+      "source": "RE",
+      "source_version": "2022-10-06; v3 2023-03-10",
+      "evidence_scope": "摘要/版本及 PDF 检索片段",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-E.02",
+      "facet": "LE-E",
+      "label": "Tool Calling Loop",
+      "canonical_owner": "AE-10",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-E.02",
+      "source": "LEAF",
+      "source_version": "2026-10-07; Expert Systems 43(11), e70442",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-E.03",
+      "facet": "LE-E",
+      "label": "Skill 执行契约",
+      "canonical_owner": "AE-10",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-E.03",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-E.04",
+      "facet": "LE-E",
+      "label": "增量任务执行",
+      "canonical_owner": "AE-08",
+      "kind": "technique",
+      "disposition": "retain",
+      "canonical_ref": "LE-E.04",
+      "source": "AH",
+      "source_version": "2025-11-26",
+      "evidence_scope": "公开报告开头/摘要片段",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-E.05",
+      "facet": "LE-E",
+      "label": "事务化与幂等执行",
+      "canonical_owner": "AE-12",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-E.05",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-F.01",
+      "facet": "LE-F",
+      "label": "Self-Refine",
+      "canonical_owner": "AE-08",
+      "kind": "pattern",
+      "disposition": "redirect_to_pattern",
+      "canonical_ref": "LP-04",
+      "source": "SR",
+      "source_version": "2023-03-30; 最新修订号未查",
+      "evidence_scope": "原始摘要",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-F.02",
+      "facet": "LE-F",
+      "label": "Reflexion",
+      "canonical_owner": "AE-08",
+      "kind": "pattern",
+      "disposition": "redirect_to_pattern",
+      "canonical_ref": "LP-05",
+      "source": "RF",
+      "source_version": "2023-03-20; v4 2023-10-10",
+      "evidence_scope": "标题、版本与初步摘要线索；机制详细审计待补",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-F.03",
+      "facet": "LE-F",
+      "label": "Evaluator-Optimizer",
+      "canonical_owner": "AE-11",
+      "kind": "pattern",
+      "disposition": "redirect_to_pattern",
+      "canonical_ref": "LP-06",
+      "source": "BE",
+      "source_version": "2024; 访问2026-12-18",
+      "evidence_scope": "官方模式摘要/对应段落检索片段",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-F.04",
+      "facet": "LE-F",
+      "label": "错误原因归类",
+      "canonical_owner": "AE-12",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-F.04",
+      "source": "LEAF",
+      "source_version": "2026-10-07; Expert Systems 43(11), e70442",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-F.05",
+      "facet": "LE-F",
+      "label": "基于反馈的策略切换",
+      "canonical_owner": "AE-08",
+      "kind": "technique",
+      "disposition": "retain",
+      "canonical_ref": "LE-F.05",
+      "source": "LEAF",
+      "source_version": "2026-10-07; Expert Systems 43(11), e70442",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-G.01",
+      "facet": "LE-G",
+      "label": "Maker-Checker 分离",
+      "canonical_owner": "AE-11",
+      "kind": "pattern",
+      "disposition": "redirect_to_pattern",
+      "canonical_ref": "LP-08",
+      "source": "LEAF",
+      "source_version": "2026-10-07; Expert Systems 43(11), e70442",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-G.02",
+      "facet": "LE-G",
+      "label": "独立证据采集",
+      "canonical_owner": "AE-11",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-G.02",
+      "source": "GATE",
+      "source_version": "blob ba1e48e0aa17329169c578889c2518c54e9bcd99",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-G.03",
+      "facet": "LE-G",
+      "label": "自动验收门禁",
+      "canonical_owner": "AE-11",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-G.03",
+      "source": "GATE",
+      "source_version": "blob ba1e48e0aa17329169c578889c2518c54e9bcd99",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-G.04",
+      "facet": "LE-G",
+      "label": "回归验证",
+      "canonical_owner": "AE-11",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-G.04",
+      "source": "METHOD",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "入口与试点代码/证据",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-G.05",
+      "facet": "LE-G",
+      "label": "收敛判定与终止",
+      "canonical_owner": "AE-08",
+      "kind": "concept",
+      "disposition": "retain",
+      "canonical_ref": "LE-G.05",
+      "source": "OS",
+      "source_version": "2026-11-02",
+      "evidence_scope": "公开文章摘要片段",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-H.01",
+      "facet": "LE-H",
+      "label": "任务状态持久化",
+      "canonical_owner": "AE-04",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-H.01",
+      "source": "AH",
+      "source_version": "2025-11-26",
+      "evidence_scope": "公开报告开头/摘要片段",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-H.02",
+      "facet": "LE-H",
+      "label": "Checkpoint",
+      "canonical_owner": "AE-04",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-H.02",
+      "source": "AH",
+      "source_version": "2025-11-26",
+      "evidence_scope": "公开报告开头/摘要片段",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-H.03",
+      "facet": "LE-H",
+      "label": "跨会话恢复",
+      "canonical_owner": "AE-04",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-H.03",
+      "source": "AH",
+      "source_version": "2025-11-26",
+      "evidence_scope": "公开报告开头/摘要片段",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-H.04",
+      "facet": "LE-H",
+      "label": "经验与失败记录",
+      "canonical_owner": "AE-04",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-H.04",
+      "source": "RF",
+      "source_version": "2023-03-20; v4 2023-10-10",
+      "evidence_scope": "标题、版本与初步摘要线索；机制详细审计待补",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-H.05",
+      "facet": "LE-H",
+      "label": "证据与决策溯源",
+      "canonical_owner": "AE-05",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-H.05",
+      "source": "GATE",
+      "source_version": "blob ba1e48e0aa17329169c578889c2518c54e9bcd99",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-I.01",
+      "facet": "LE-I",
+      "label": "有限重试",
+      "canonical_owner": "AE-12",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-I.01",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-I.02",
+      "facet": "LE-I",
+      "label": "环境故障恢复",
+      "canonical_owner": "AE-12",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-I.02",
+      "source": "AH",
+      "source_version": "2025-11-26",
+      "evidence_scope": "公开报告开头/摘要片段",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-I.03",
+      "facet": "LE-I",
+      "label": "回滚与补偿",
+      "canonical_owner": "AE-12",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-I.03",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-I.04",
+      "facet": "LE-I",
+      "label": "已验收成果保护",
+      "canonical_owner": "AE-12",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-I.04",
+      "source": "METHOD",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "入口与试点代码/证据",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-I.05",
+      "facet": "LE-I",
+      "label": "异常隔离与降级",
+      "canonical_owner": "AE-12",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-I.05",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-J.01",
+      "facet": "LE-J",
+      "label": "Worker-Evaluator 协作",
+      "canonical_owner": "AE-09",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-J.01",
+      "source": "BE",
+      "source_version": "2024; 访问2026-12-18",
+      "evidence_scope": "官方模式摘要/对应段落检索片段",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis",
+      "related_pattern": "LP-12"
+    },
+    {
+      "old_id": "LE-J.02",
+      "facet": "LE-J",
+      "label": "并行循环",
+      "canonical_owner": "AE-09",
+      "kind": "pattern",
+      "disposition": "redirect_to_pattern",
+      "canonical_ref": "LP-13",
+      "source": "BE",
+      "source_version": "2024; 访问2026-12-18",
+      "evidence_scope": "官方模式摘要/对应段落检索片段",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-J.03",
+      "facet": "LE-J",
+      "label": "嵌套循环",
+      "canonical_owner": "AE-08",
+      "kind": "concept",
+      "disposition": "retain",
+      "canonical_ref": "LE-J.03",
+      "source": "LEAF",
+      "source_version": "2026-10-07; Expert Systems 43(11), e70442",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-J.04",
+      "facet": "LE-J",
+      "label": "Worktree 与写入隔离",
+      "canonical_owner": "AE-07",
+      "kind": "implementation",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-J.04",
+      "source": "SYM",
+      "source_version": "main; 未锁 Git SHA，2026-12-18",
+      "evidence_scope": "§1 lines 179–181",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-J.05",
+      "facet": "LE-J",
+      "label": "多任务同步与合并",
+      "canonical_owner": "AE-09",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-J.05",
+      "source": "BE",
+      "source_version": "2024; 访问2026-12-18",
+      "evidence_scope": "官方模式摘要/对应段落检索片段",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-K.01",
+      "facet": "LE-K",
+      "label": "权限与操作边界",
+      "canonical_owner": "AE-13",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-K.01",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-K.02",
+      "facet": "LE-K",
+      "label": "Token 与费用预算",
+      "canonical_owner": "AE-14",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-K.02",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-K.03",
+      "facet": "LE-K",
+      "label": "Trace 追踪",
+      "canonical_owner": "AE-14",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-K.03",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-K.04",
+      "facet": "LE-K",
+      "label": "运行指标与告警",
+      "canonical_owner": "AE-14",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-K.04",
+      "source": "LEAF",
+      "source_version": "2026-10-07; Expert Systems 43(11), e70442",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-K.05",
+      "facet": "LE-K",
+      "label": "人工升级与审批",
+      "canonical_owner": "AE-13",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-K.05",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-L.01",
+      "facet": "LE-L",
+      "label": "错题库及案例库",
+      "canonical_owner": "AE-15",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-L.01",
+      "source": "METHOD",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "入口与试点代码/证据",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-L.02",
+      "facet": "LE-L",
+      "label": "方法卡提炼",
+      "canonical_owner": "AE-15",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-L.02",
+      "source": "METHOD",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "入口与试点代码/证据",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-L.03",
+      "facet": "LE-L",
+      "label": "Skill 能力增强",
+      "canonical_owner": "AE-10",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-L.03",
+      "source": "METHOD",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "入口与试点代码/证据",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-L.04",
+      "facet": "LE-L",
+      "label": "新模型与工具的对照评测",
+      "canonical_owner": "AE-11",
+      "kind": "technique",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-L.04",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "supported",
+      "review": "candidate; exact taxonomy is synthesis"
+    },
+    {
+      "old_id": "LE-L.05",
+      "facet": "LE-L",
+      "label": "循环架构版本演进",
+      "canonical_owner": "AE-15",
+      "kind": "concept",
+      "disposition": "reference_domain",
+      "canonical_ref": "LE-L.05",
+      "source": "OSCORE",
+      "source_version": "baseline 73abcd801b83f186b4cf679ba471cfd378db11d7",
+      "evidence_scope": "全文",
+      "claim_basis": "inferred",
+      "review": "candidate; exact taxonomy is synthesis"
+    }
+  ],
+  "patterns": [
+    {
+      "old_id": "LP-01",
+      "label": "ReAct",
+      "links": [
+        "LE-E.01",
+        "LE-F.05"
+      ],
+      "source": "RE",
+      "evidence_scope": "摘要/版本及 PDF 检索片段",
+      "claim_basis": "named_pattern_supported",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-02",
+      "label": "Plan-Execute-Verify",
+      "links": [
+        "LE-D.01",
+        "LE-E.04",
+        "LE-G.03"
+      ],
+      "source": "LEAF",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "named_pattern_supported",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-03",
+      "label": "Ralph",
+      "links": [
+        "LE-E.04",
+        "LE-H.03",
+        "LE-I.01"
+      ],
+      "source": "RALPH",
+      "evidence_scope": "标题/作者/日期与公开摘要线索",
+      "claim_basis": "candidate_or_partial_support",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-04",
+      "label": "Self-Refine",
+      "links": [
+        "LE-F.01",
+        "LE-B.02"
+      ],
+      "source": "SR",
+      "evidence_scope": "原始摘要",
+      "claim_basis": "named_pattern_supported",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-05",
+      "label": "Reflexion",
+      "links": [
+        "LE-F.02",
+        "LE-H.04"
+      ],
+      "source": "RF",
+      "evidence_scope": "标题、版本与初步摘要线索；机制详细审计待补",
+      "claim_basis": "candidate_or_partial_support",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-06",
+      "label": "Evaluator-Optimizer",
+      "links": [
+        "LE-F.03",
+        "LE-G.01"
+      ],
+      "source": "BE",
+      "evidence_scope": "官方模式摘要/对应段落检索片段",
+      "claim_basis": "named_pattern_supported",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-07",
+      "label": "Test-Driven",
+      "links": [
+        "LE-G.03",
+        "LE-E.04"
+      ],
+      "source": "LEAF",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "named_pattern_supported",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-08",
+      "label": "Maker-Checker",
+      "links": [
+        "LE-G.01",
+        "LE-G.02",
+        "LE-J.01"
+      ],
+      "source": "LEAF",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "named_pattern_supported",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-09",
+      "label": "Regression Protection",
+      "links": [
+        "LE-G.04",
+        "LE-I.04"
+      ],
+      "source": "METHOD",
+      "evidence_scope": "入口与试点代码/证据",
+      "claim_basis": "candidate_or_partial_support",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-10",
+      "label": "Explore-Narrow",
+      "links": [
+        "LE-D.02",
+        "LE-D.04"
+      ],
+      "source": "LEAF",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "named_pattern_supported",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-11",
+      "label": "Evidence-Driven Research",
+      "links": [
+        "LE-G.02",
+        "LE-H.05"
+      ],
+      "source": "GATE",
+      "evidence_scope": "全文",
+      "claim_basis": "candidate_or_partial_support",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-12",
+      "label": "Orchestrator-Workers",
+      "links": [
+        "LE-J.01",
+        "LE-D.03"
+      ],
+      "source": "BE",
+      "evidence_scope": "官方模式摘要/对应段落检索片段",
+      "claim_basis": "named_pattern_supported",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-13",
+      "label": "Parallel Task",
+      "links": [
+        "LE-J.02",
+        "LE-J.04",
+        "LE-J.05"
+      ],
+      "source": "BE",
+      "evidence_scope": "官方模式摘要/对应段落检索片段",
+      "claim_basis": "candidate_or_partial_support",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-14",
+      "label": "Human-in-the-Loop",
+      "links": [
+        "LE-K.05",
+        "LE-K.01"
+      ],
+      "source": "LEAF",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "named_pattern_supported",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-15",
+      "label": "Continuous Maintenance",
+      "links": [
+        "LE-C.01",
+        "LE-G.04",
+        "LE-I.01"
+      ],
+      "source": "LEAF",
+      "evidence_scope": "abstract lines 85–89",
+      "claim_basis": "named_pattern_supported",
+      "disposition": "retain"
+    },
+    {
+      "old_id": "LP-16",
+      "label": "Controlled Evolution",
+      "links": [
+        "LE-L.03",
+        "LE-L.04",
+        "LE-L.05"
+      ],
+      "source": "OSCORE",
+      "evidence_scope": "全文",
+      "claim_basis": "candidate_or_partial_support",
+      "disposition": "retain"
+    }
+  ],
+  "methods": [
+    {
+      "old_id": "MC-01",
+      "disposition": "retain_expand_v2",
+      "source": "GATE",
+      "evidence_scope": "全文",
+      "claim_basis": "candidate_method_synthesis"
+    },
+    {
+      "old_id": "MC-02",
+      "disposition": "retain_expand_v2",
+      "source": "AH",
+      "evidence_scope": "公开报告开头/摘要片段",
+      "claim_basis": "candidate_method_synthesis"
+    },
+    {
+      "old_id": "MC-03",
+      "disposition": "retain_expand_v2",
+      "source": "AH",
+      "evidence_scope": "公开报告开头/摘要片段",
+      "claim_basis": "candidate_method_synthesis"
+    },
+    {
+      "old_id": "MC-04",
+      "disposition": "retain_expand_v2",
+      "source": "GATE",
+      "evidence_scope": "全文",
+      "claim_basis": "candidate_method_synthesis"
+    },
+    {
+      "old_id": "MC-05",
+      "disposition": "retain_expand_v2",
+      "source": "METHOD",
+      "evidence_scope": "入口与试点代码/证据",
+      "claim_basis": "candidate_method_synthesis"
+    },
+    {
+      "old_id": "MC-06",
+      "disposition": "retain_expand_v2",
+      "source": "OS",
+      "evidence_scope": "公开文章摘要片段",
+      "claim_basis": "candidate_method_synthesis"
+    },
+    {
+      "old_id": "MC-07",
+      "disposition": "retain_expand_v2",
+      "source": "METHOD",
+      "evidence_scope": "入口与试点代码/证据",
+      "claim_basis": "candidate_method_synthesis"
+    },
+    {
+      "old_id": "MC-08",
+      "disposition": "retain_expand_v2",
+      "source": "OSCORE",
+      "evidence_scope": "全文",
+      "claim_basis": "candidate_method_synthesis"
+    }
+  ]
+}

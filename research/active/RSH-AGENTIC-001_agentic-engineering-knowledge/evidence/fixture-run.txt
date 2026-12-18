@@ -1,0 +1,17 @@
+Date: 2026-12-18; environment: isolated workspace scratch; Python 3.12.16; source baseline 73abcd801b83f186b4cf679ba471cfd378db11d7
+Commands: python3 retrieval-check.py > retrieval-output.json && python3 method/test_recheck.py > recheck-output.txt
+Exit code: 0
+Python 3.12.16
+84cc5ba50eb4212ef3f048e43f6dff6f654b4cba9f7a307c428c1227c1c29068  retrieval-check.py
+e93fafaa01402d3ff905a34f898b2c2b55cda1ce1927478af500df353fb5cce8  retrieval-fixture.json
+f9b78f19cf34f7f921029fee6cdacc5f74514dec66de1662a0861d68a636348f  method/recheck.py
+76bc1516df3937ca299f68ad30e82eea8d8bc16bf8567f0887ee137c21f857d1  method/test_recheck.py
+100 项分流与边界 ID 通过
+缺少 affected 转复验通过
+缺少 verified 转复验通过
+缺少 evidence 转复验通过
+缺少 status 转复验通过
+空输入、重复 ID、空 ID 拒绝通过
+{'A': {'correct': 9, 'total': 24, 'inspected_entries': 27}, 'B': {'correct': 24, 'total': 24, 'inspected_entries': 21}, 'C': {'correct': 24, 'total': 24, 'inspected_entries': 168}}
+
+Scope: synthetic retrieval and existing synthetic recheck; no real business or agent loop. Original recheck source and test read from GitHub and staged untouched into scratch (trailing newline may differ); SHA256 above describes staged bytes.

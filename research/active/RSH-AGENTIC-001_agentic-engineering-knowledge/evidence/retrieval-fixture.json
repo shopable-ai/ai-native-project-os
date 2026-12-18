@@ -1,0 +1,136 @@
+{
+  "version": "R2-fixture-v1",
+  "scope": "synthetic_retrieval_only",
+  "repeat": 3,
+  "metric": "exact top1, abstention on unsupported/ambiguous, inspected entries, duplicate storage copies, logical edit touches; no wall-clock user inference",
+  "cards": [
+    {
+      "id": "MC-01",
+      "owner": "AE-02",
+      "query": "完成契约",
+      "aliases": [
+        "目标停止",
+        "验收条件"
+      ],
+      "problem": "目标漂移"
+    },
+    {
+      "id": "MC-02",
+      "owner": "AE-04",
+      "query": "状态恢复",
+      "aliases": [
+        "断点继续",
+        "交接快照"
+      ],
+      "problem": "跨会话恢复"
+    },
+    {
+      "id": "MC-03",
+      "owner": "AE-08",
+      "query": "增量执行",
+      "aliases": [
+        "最小差量"
+      ],
+      "problem": "只修失败项"
+    },
+    {
+      "id": "MC-04",
+      "owner": "AE-11",
+      "query": "独立验收",
+      "aliases": [
+        "独立核验",
+        "结果读回"
+      ],
+      "problem": "真假完成"
+    },
+    {
+      "id": "MC-05",
+      "owner": "AE-12",
+      "query": "回归保护",
+      "aliases": [
+        "保护已通过项",
+        "防止回退"
+      ],
+      "problem": "历史通过失效"
+    },
+    {
+      "id": "MC-06",
+      "owner": "AE-08",
+      "query": "预算与终止",
+      "aliases": [
+        "无进展",
+        "预算耗尽"
+      ],
+      "problem": "无限循环"
+    },
+    {
+      "id": "MC-07",
+      "owner": "AE-15",
+      "query": "经验沉淀",
+      "aliases": [
+        "错题库"
+      ],
+      "problem": "反复出错"
+    },
+    {
+      "id": "MC-08",
+      "owner": "AE-15",
+      "query": "受控能力演进",
+      "aliases": [
+        "模型升级"
+      ],
+      "problem": "能力退化"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "Q1",
+      "query": "回归保护",
+      "hint": "AE-12",
+      "want": "MC-05"
+    },
+    {
+      "id": "Q2",
+      "query": "保护已通过项",
+      "hint": "AE-08",
+      "want": "MC-05"
+    },
+    {
+      "id": "Q3",
+      "query": "断点继续",
+      "hint": "AE-07",
+      "want": "MC-02"
+    },
+    {
+      "id": "Q4",
+      "query": "独立核验",
+      "hint": "AE-08",
+      "want": "MC-04"
+    },
+    {
+      "id": "Q5",
+      "query": "无限循环",
+      "hint": "AE-08",
+      "want": "MC-06"
+    },
+    {
+      "id": "Q6",
+      "query": "模型升级",
+      "hint": "AE-06",
+      "want": "MC-08"
+    },
+    {
+      "id": "Q7",
+      "query": "不存在的方法",
+      "hint": "AE-08",
+      "want": null
+    },
+    {
+      "id": "Q8",
+      "query": "不要执行，只翻译回归保护",
+      "hint": "AE-12",
+      "want": null
+    }
+  ],
+  "protocol": "Same canonical cards and query/hint for A owner-title scan, B owner-title plus relation/alias index, C task-first flat search using same aliases. A is deliberately ablated not faithful R1. Deterministic string match; author labels and aliases know sample. No actual user retrieval or latency comparison. Negated translation case must abstain. Budget: 8 queries x 3 strategies x 3 repetitions, no external actions."
+}

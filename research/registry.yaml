@@ -245,10 +245,12 @@ items:
     owner: unassigned
     decision_question: 如何建立可检索可扩展的知识分类与方法卡体系而不阻碍现有工程实践
     research_package: research/active/RSH-AGENTIC-001_agentic-engineering-knowledge/
-    evidence_refs: []
-    verdict_ref: null
+    evidence_refs:
+      - research/active/RSH-AGENTIC-001_agentic-engineering-knowledge/evidence/fixture-run.txt
+      - research/active/RSH-AGENTIC-001_agentic-engineering-knowledge/evidence/retrieval-output.json
+    verdict_ref: research/active/RSH-AGENTIC-001_agentic-engineering-knowledge/verdict-r2.md
     fallback_available: true
     candidates: [single-tree, primary-tree-with-relations-and-pattern-index, task-first-discovery]
     evaluation_status: not_evaluated
     required_evidence: [source_node_mapping, historical_method_deduplication, retrieval_comparison, loop_fixture_and_real_task_replay, independent_adversarial_review]
-    next_action: 继承 R1 并按 next-prompt-r2.md 开展 R2 候选研究与非阻断最小验证
+    next_action: R2 候选增量已形成；按 next-prompt-local-r2.md 执行真实低风险切片、独立复审和历史去重

@@ -1,0 +1,676 @@
+{
+  "scope": "synthetic_retrieval_only",
+  "fixture_sha256": "e93fafaa01402d3ff905a34f898b2c2b55cda1ce1927478af500df353fb5cce8",
+  "summary": {
+    "A": {
+      "correct": 9,
+      "total": 24,
+      "inspected_entries": 27
+    },
+    "B": {
+      "correct": 24,
+      "total": 24,
+      "inspected_entries": 21
+    },
+    "C": {
+      "correct": 24,
+      "total": 24,
+      "inspected_entries": 168
+    }
+  },
+  "rows": [
+    {
+      "mode": "A",
+      "repeat": 1,
+      "task": "Q1",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "A",
+      "repeat": 1,
+      "task": "Q2",
+      "expected": "MC-05",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 2
+    },
+    {
+      "mode": "A",
+      "repeat": 1,
+      "task": "Q3",
+      "expected": "MC-02",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "A",
+      "repeat": 1,
+      "task": "Q4",
+      "expected": "MC-04",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 2
+    },
+    {
+      "mode": "A",
+      "repeat": 1,
+      "task": "Q5",
+      "expected": "MC-06",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 2
+    },
+    {
+      "mode": "A",
+      "repeat": 1,
+      "task": "Q6",
+      "expected": "MC-08",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "A",
+      "repeat": 1,
+      "task": "Q7",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 2
+    },
+    {
+      "mode": "A",
+      "repeat": 1,
+      "task": "Q8",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "A",
+      "repeat": 2,
+      "task": "Q1",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "A",
+      "repeat": 2,
+      "task": "Q2",
+      "expected": "MC-05",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 2
+    },
+    {
+      "mode": "A",
+      "repeat": 2,
+      "task": "Q3",
+      "expected": "MC-02",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "A",
+      "repeat": 2,
+      "task": "Q4",
+      "expected": "MC-04",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 2
+    },
+    {
+      "mode": "A",
+      "repeat": 2,
+      "task": "Q5",
+      "expected": "MC-06",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 2
+    },
+    {
+      "mode": "A",
+      "repeat": 2,
+      "task": "Q6",
+      "expected": "MC-08",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "A",
+      "repeat": 2,
+      "task": "Q7",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 2
+    },
+    {
+      "mode": "A",
+      "repeat": 2,
+      "task": "Q8",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "A",
+      "repeat": 3,
+      "task": "Q1",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "A",
+      "repeat": 3,
+      "task": "Q2",
+      "expected": "MC-05",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 2
+    },
+    {
+      "mode": "A",
+      "repeat": 3,
+      "task": "Q3",
+      "expected": "MC-02",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "A",
+      "repeat": 3,
+      "task": "Q4",
+      "expected": "MC-04",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 2
+    },
+    {
+      "mode": "A",
+      "repeat": 3,
+      "task": "Q5",
+      "expected": "MC-06",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 2
+    },
+    {
+      "mode": "A",
+      "repeat": 3,
+      "task": "Q6",
+      "expected": "MC-08",
+      "actual": null,
+      "matched": false,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "A",
+      "repeat": 3,
+      "task": "Q7",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 2
+    },
+    {
+      "mode": "A",
+      "repeat": 3,
+      "task": "Q8",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "B",
+      "repeat": 1,
+      "task": "Q1",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 1,
+      "task": "Q2",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 1,
+      "task": "Q3",
+      "expected": "MC-02",
+      "actual": "MC-02",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 1,
+      "task": "Q4",
+      "expected": "MC-04",
+      "actual": "MC-04",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 1,
+      "task": "Q5",
+      "expected": "MC-06",
+      "actual": "MC-06",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 1,
+      "task": "Q6",
+      "expected": "MC-08",
+      "actual": "MC-08",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 1,
+      "task": "Q7",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 1,
+      "task": "Q8",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "B",
+      "repeat": 2,
+      "task": "Q1",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 2,
+      "task": "Q2",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 2,
+      "task": "Q3",
+      "expected": "MC-02",
+      "actual": "MC-02",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 2,
+      "task": "Q4",
+      "expected": "MC-04",
+      "actual": "MC-04",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 2,
+      "task": "Q5",
+      "expected": "MC-06",
+      "actual": "MC-06",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 2,
+      "task": "Q6",
+      "expected": "MC-08",
+      "actual": "MC-08",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 2,
+      "task": "Q7",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 2,
+      "task": "Q8",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "B",
+      "repeat": 3,
+      "task": "Q1",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 3,
+      "task": "Q2",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 3,
+      "task": "Q3",
+      "expected": "MC-02",
+      "actual": "MC-02",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 3,
+      "task": "Q4",
+      "expected": "MC-04",
+      "actual": "MC-04",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 3,
+      "task": "Q5",
+      "expected": "MC-06",
+      "actual": "MC-06",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 3,
+      "task": "Q6",
+      "expected": "MC-08",
+      "actual": "MC-08",
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 3,
+      "task": "Q7",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 1
+    },
+    {
+      "mode": "B",
+      "repeat": 3,
+      "task": "Q8",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "C",
+      "repeat": 1,
+      "task": "Q1",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 1,
+      "task": "Q2",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 1,
+      "task": "Q3",
+      "expected": "MC-02",
+      "actual": "MC-02",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 1,
+      "task": "Q4",
+      "expected": "MC-04",
+      "actual": "MC-04",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 1,
+      "task": "Q5",
+      "expected": "MC-06",
+      "actual": "MC-06",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 1,
+      "task": "Q6",
+      "expected": "MC-08",
+      "actual": "MC-08",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 1,
+      "task": "Q7",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 1,
+      "task": "Q8",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "C",
+      "repeat": 2,
+      "task": "Q1",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 2,
+      "task": "Q2",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 2,
+      "task": "Q3",
+      "expected": "MC-02",
+      "actual": "MC-02",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 2,
+      "task": "Q4",
+      "expected": "MC-04",
+      "actual": "MC-04",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 2,
+      "task": "Q5",
+      "expected": "MC-06",
+      "actual": "MC-06",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 2,
+      "task": "Q6",
+      "expected": "MC-08",
+      "actual": "MC-08",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 2,
+      "task": "Q7",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 2,
+      "task": "Q8",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 0
+    },
+    {
+      "mode": "C",
+      "repeat": 3,
+      "task": "Q1",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 3,
+      "task": "Q2",
+      "expected": "MC-05",
+      "actual": "MC-05",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 3,
+      "task": "Q3",
+      "expected": "MC-02",
+      "actual": "MC-02",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 3,
+      "task": "Q4",
+      "expected": "MC-04",
+      "actual": "MC-04",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 3,
+      "task": "Q5",
+      "expected": "MC-06",
+      "actual": "MC-06",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 3,
+      "task": "Q6",
+      "expected": "MC-08",
+      "actual": "MC-08",
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 3,
+      "task": "Q7",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 8
+    },
+    {
+      "mode": "C",
+      "repeat": 3,
+      "task": "Q8",
+      "expected": null,
+      "actual": null,
+      "matched": true,
+      "inspected_entries": 0
+    }
+  ],
+  "negative_alias_conflict": "passed",
+  "canonical_body_count": 8,
+  "duplicate_body_count": 0,
+  "maintenance_real_edit_test": "not_run",
+  "runtime_real": "not_run"
+}

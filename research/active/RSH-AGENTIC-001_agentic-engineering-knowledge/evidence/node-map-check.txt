@@ -1,0 +1,4 @@
+2026-12-18 · V8 read-only static check in tool execution
+Counts domains=15 facets=12 nodes=60 patterns=16 methods=8; unique stable IDs=111
+Checked unique ID set, expected counts, every node's canonical_owner/canonical_ref/facet/source and each pattern link resolving; errors=0.
+No general graph algorithm/edge-type validator, source semantic correctness, loop runtime or repo full check performed.

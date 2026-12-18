@@ -13,3 +13,8 @@
 遵循 [研究工作流](../../../docs/research/RESEARCH_WORKFLOW.md) 与 [评分规范](../../../docs/governance/GATES_PROOF_SCORING.md)。blocks_decision: DECIDE-AGENTIC-KNOWLEDGE-ORGANIZATION（候选登记，不代表已批准决策）；blocking_active: false；owner: unassigned；无阻断批准人或激活申请；不阻碍既有 RSH-METHOD-001 试用。只在明确决策依赖、授权及解除条件成立后另行申请阻断。
 
 成功条件：主归属和交叉关系一致；与历史方法有可追溯映射；来源逐项审计；同一任务集比较方案；最小闭环可复验；独立反方结果与评分快照符合既有门禁。R1 静态文本不证明真实循环可运行。R2 目标设计分95+，不得将目标分当当前分。
+
+## R2 增量入口（2026-12-18）
+- [R2 知识体系与七树](knowledge-universe-r2.zh-CN.md) · [节点迁移](node-map-r2.json) · [来源](source-audit-r2.md) · [历史对账](historical-mapping-r2.md)
+- [方法与模式](methods-r2.md) · [对照](options-r2.md) · [实验及证据](experiment-plan-r2.md) · [评审](adversarial-review-r2.md) · [R2 Verdict](verdict-r2.md)
+- [本地 Codex 真实实践接续](next-prompt-local-r2.md)。本轮仍为候选、非阻断、not_evaluated；R1 原始文件保留。
