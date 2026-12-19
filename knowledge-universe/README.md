@@ -4,8 +4,8 @@
 
 | 问题 | 入口 |
 |---|---|
-| Agentic Engineering 领域结构 | [15 域](https://github.com/shopable-ai/knowledge-universe/tree/main/universes/agentic-engineering) |
-| Loop Engineering 实践与模式 | [12 切面、60 节点](https://github.com/shopable-ai/knowledge-universe/tree/main/universes/agentic-engineering/loop-engineering) · [16 模式](https://github.com/shopable-ai/knowledge-universe/tree/main/universes/agentic-engineering/patterns) |
+| Agentic Engineering 领域结构 | [15 域](https://github.com/shopable-ai/knowledge-universe/blob/main/domains/agentic-engineering/README.md) |
+| Loop Engineering 实践与模式 | [12 切面、60 节点](https://github.com/shopable-ai/knowledge-universe/blob/main/domains/agentic-engineering/loop-engineering/README.md) · [16 模式](https://github.com/shopable-ai/knowledge-universe/blob/main/domains/agentic-engineering/patterns/README.md) |
 | 工程方法 | [Method Universe](../method-universe/README.md) |
 | 无跨仓访问权 / 追溯研究 | [R2 原研究快照](https://github.com/shopable-ai/ai-native-project-os/tree/3e15b146a9e9316c9457eabe67f5e4c31f1edf45/research/active/RSH-AGENTIC-001_agentic-engineering-knowledge) |
 
